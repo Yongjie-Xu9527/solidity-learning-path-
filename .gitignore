@@ -1,0 +1,33 @@
+node_modules/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Hardhat
+cache/
+artifacts/
+coverage/
+coverage.json
+typechain/
+typechain-types/
+
+# Deployed addresses (local network, not useful to others)
+deployed-addresses.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Claude Code
+.claude/
+
+# Misc
+*.tmp
+*.log

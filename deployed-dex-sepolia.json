@@ -1,0 +1,11 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "deployer": "0x240F738Af3bE190960606B2Ce85a3b55D2776e29",
+  "timestamp": "2026-03-06T07:52:38.728Z",
+  "contracts": {
+    "TokenA": "0x8F22c033422F990bCbdF23349019B9E9cf9B85e8",
+    "TokenB": "0x0D838cFB49d26d4bE27652D7E077C3F412f4d87C",
+    "SimpleDEX": "0x065b86FCACe472be9b88E68bFA12E9de3d92389A"
+  }
+}

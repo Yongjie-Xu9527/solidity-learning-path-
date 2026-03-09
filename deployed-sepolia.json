@@ -1,0 +1,10 @@
+{
+  "network": "sepolia",
+  "deployer": "0x240F738Af3bE190960606B2Ce85a3b55D2776e29",
+  "contracts": {
+    "BasicStorage": "0x9D25C0B29C32078A8BBFf74cE6a79a206a7d3DAf",
+    "SimpleToken": "0xBCb8FA38a852BcEaDF6843fdd5D5a8abc24E08C3",
+    "SimpleNFT": "0x356C44BFf46D97e1caF3EeD53999D2F6b44Fa5A8",
+    "DAO": "0x3DB9D22A9d3F961243f947F6f9aE88c64796bf5d"
+  }
+}
